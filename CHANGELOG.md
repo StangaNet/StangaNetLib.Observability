@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [1.1.1] - 2026-12-18
+
+### Changed
+- Update dependencies: `StangaNetLib.Core` 1.0.0 → 1.0.1.
+- Update test dependencies and align repository tooling (EditorConfig, .gitattributes, .gitignore, Directory.Build.props).
+
 ## [1.1.0] - 2026-10-23
 
 ### Added
@@ -37,6 +43,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - Unused local `Common/Result` and `Common/Guard` duplicates (use `StangaNetLib.Core`).
 
-[Unreleased]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.1.0...v1.1.1
 [1.0.1]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/StangaNet/StangaNetLib.Observability/releases/tag/v1.0.0
