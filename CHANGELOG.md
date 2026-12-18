@@ -8,6 +8,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [2.0.0] - 2026-12-18
+
+### Removed
+- **Breaking:** drop the `net8.0` and `net9.0` target frameworks — .NET 8 and .NET 9 reached end of support on 2026-11-10. Projects on .NET 8/9 can keep using 1.1.1; the 1.x line is deprecated and receives no further updates.
+
+### Changed
+- Target `net10.0` and `net11.0`; build with .NET SDK 11. No public API changes.
+- Update dependencies: `StangaNetLib.Core` 1.0.1 → 2.0.0.
+- Update test dependencies.
+
 ## [1.1.1] - 2026-12-18
 
 ### Changed
@@ -43,7 +53,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 - Unused local `Common/Result` and `Common/Guard` duplicates (use `StangaNetLib.Core`).
 
-[Unreleased]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.1.1...v2.0.0
 [1.1.1]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.1.0...v1.1.1
 [1.0.1]: https://github.com/StangaNet/StangaNetLib.Observability/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/StangaNet/StangaNetLib.Observability/releases/tag/v1.0.0

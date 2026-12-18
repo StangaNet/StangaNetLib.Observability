@@ -1,7 +1,7 @@
 # StangaNetLib.Observability
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.Observability/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.Observability/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.1.1-blue)
+![NuGet](https://img.shields.io/badge/nuget-2.0.0-blue)
 ![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 ASP.NET Core observability middleware: correlation IDs, structured request logging, global exception handling (RFC 7807 ProblemDetails), ETag conditional requests, security headers, and PII log masking. Integrates with [`StangaNetLib.Core`](https://github.com/StangaNet/StangaNetLib.Core) (`Result`, `Guard`, `DomainException`).
@@ -28,7 +28,7 @@ The package is hosted on **GitHub Packages** (pulls Core from the same feed).
 
 ```xml
 <!-- .csproj -->
-<PackageReference Include="StangaNetLib.Observability" Version="1.1.1" />
+<PackageReference Include="StangaNetLib.Observability" Version="2.0.0" />
 ```
 
 ## Supported frameworks
